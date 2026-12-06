@@ -49,16 +49,6 @@
             "win": 5228
         }
     },
-    "HiramKlatten": {
-        "s": {
-            "mission": 813,
-            "win": 401
-        },
-        "r": {
-            "mission": 20355,
-            "win": 10883
-        }
-    },
     "QuesadillaFemboy": {
         "s": {
             "mission": 818,
@@ -250,16 +240,6 @@
         }
     },
     "Alejandro1103": {
-        "s": {
-            "mission": 0,
-            "win": 0
-        },
-        "r": {
-            "mission": 0,
-            "win": 0
-        }
-    },
-    "молитва монолита": {
         "s": {
             "mission": 0,
             "win": 0
